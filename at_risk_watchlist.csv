@@ -1,0 +1,21 @@
+client_name,account_tier,total_revenue,churn_score,days_inactive,rev_trend_pct,risk_band
+Anika Davies,Premium,24506.29,51.9,76,-78.955855372365,Medium Risk
+Omar Brown,Premium,22693.56,42.6,34,-68.51370125746631,Medium Risk
+Rohan Li,Premium,21547.15,75.0,210,-100.0,High Risk
+Ella White,Premium,20700.56,75.0,420,-100.0,High Risk
+Charlie Yang,Premium,19695.9,75.0,313,-100.0,High Risk
+Anika Zhang,Premium,18483.82,75.0,296,-100.0,High Risk
+Sophie Zhang,Premium,17968.41,75.0,271,-100.0,High Risk
+Charlotte Kumar,Premium,17437.65,75.0,256,-100.0,High Risk
+Fang Khan,Premium,14914.88,75.0,267,-100.0,High Risk
+Charlie Li,Premium,14574.67,73.7,174,-100.0,High Risk
+Aisha Gupta,Premium,11683.89,75.0,322,-100.0,High Risk
+Yan Zhou,Premium,11644.79,75.0,481,-100.0,High Risk
+Sophie Yang,Premium,10669.41,75.0,451,-100.0,High Risk
+Mia Wang,Premium,9636.25,67.2,145,-100.0,High Risk
+Rohan Nguyen,Premium,9327.5,72.6,169,-100.0,High Risk
+Liang Ahmed,Premium,9048.63,75.0,314,-100.0,High Risk
+Rohan Smith,Premium,8952.07,75.0,377,-100.0,High Risk
+Wei Zhou,Premium,8425.77,75.0,539,-100.0,High Risk
+Oliver Ahmed,Premium,8161.53,75.0,415,-100.0,High Risk
+Mia Brown,Premium,7597.45,75.0,420,-100.0,High Risk

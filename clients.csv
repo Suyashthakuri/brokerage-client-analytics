@@ -1,0 +1,501 @@
+client_id,client_name,account_tier,suburb,state,aum,products_held,product_count,onboard_date,churn_risk_actual
+CLT0001,William Smith,Silver,Parramatta,VIC,53090.51,ASX Equities|US Equities|ETFs,3,2022-02-24,Low
+CLT0002,James Gupta,Gold,Surry Hills,WA,480285.72,ASX Equities|ETFs|CFDs,3,2021-05-07,Medium
+CLT0003,Kai Wu,Gold,Chatswood,WA,392797.58,ASX Equities|US Equities|ETFs,3,2020-10-12,Low
+CLT0004,Ella Williams,Premium,Mosman,NSW,3193963.18,ASX Equities|ETFs|Options|Managed Funds,4,2021-02-27,Low
+CLT0005,Aisha Patel,Silver,Surry Hills,SA,36701.4,ASX Equities|US Equities|ETFs|CFDs,4,2020-07-31,Low
+CLT0006,Jack White,Standard,North Sydney,QLD,4743.87,ASX Equities|ETFs|CFDs,3,2021-11-09,Low
+CLT0007,Sophie Wilson,Silver,Mosman,SA,29356.27,ASX Equities|US Equities|ETFs|CFDs,4,2021-05-01,Low
+CLT0008,Jack Ahmed,Silver,Chatswood,VIC,89963.21,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-09-20,Medium
+CLT0009,James Singh,Silver,Chatswood,SA,70083.63,ASX Equities|US Equities|ETFs|Options,4,2021-09-26,Medium
+CLT0010,Ravi Gupta,Standard,Surry Hills,SA,17993.74,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-12-19,Medium
+CLT0011,Neha Tran,Standard,Sydney CBD,SA,1494.03,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-01-31,High
+CLT0012,George Sharma,Gold,Brisbane CBD,NSW,487963.94,ASX Equities|ETFs|CFDs,3,2021-11-26,Low
+CLT0013,Amelia Tran,Standard,New Farm,VIC,20978.62,ASX Equities|US Equities|ETFs|CFDs,4,2022-07-27,Low
+CLT0014,Vikram Wu,Standard,Mosman,SA,6096.14,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2021-01-14,Low
+CLT0015,Arjun Johnson,Gold,New Farm,VIC,172729.99,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-02-24,Low
+CLT0016,Xin Zhang,Standard,Fitzroy,NSW,5401.71,ASX Equities|CFDs|Options,3,2021-04-21,High
+CLT0017,Liam Zhang,Silver,Surry Hills,QLD,47818.17,ASX Equities|CFDs|Options,3,2022-08-24,High
+CLT0018,George Tran,Silver,Mosman,VIC,64356.73,ASX Equities|ETFs|CFDs,3,2022-09-16,High
+CLT0019,Ella Zhang,Silver,New Farm,WA,57395.88,ASX Equities|US Equities|ETFs|CFDs,4,2021-10-18,Low
+CLT0020,Neha Taylor,Gold,North Sydney,SA,216491.66,ASX Equities|US Equities|CFDs,3,2022-10-04,Low
+CLT0021,William Zhou,Premium,Parramatta,WA,3253338.03,ASX Equities|ETFs,2,2021-04-02,Low
+CLT0022,Chloe Liu,Silver,Melbourne CBD,NSW,35462.04,ASX Equities|US Equities|ETFs|CFDs,4,2022-01-13,Medium
+CLT0023,Mia Wang,Premium,Randwick,VIC,1814650.92,US Equities|ETFs|CFDs,3,2021-05-05,Medium
+CLT0024,Charlie Nguyen,Silver,Bondi,QLD,52477.14,ASX Equities|ETFs|CFDs|Managed Funds,4,2022-01-27,Low
+CLT0025,Ravi Yang,Premium,Manly,NSW,2552314.93,ASX Equities|US Equities|ETFs|CFDs,4,2021-05-15,Low
+CLT0026,Xin Wu,Premium,Sydney CBD,NSW,4033291.83,ASX Equities|US Equities|ETFs|Options,4,2022-02-22,Low
+CLT0027,William Nguyen,Premium,Southbank,VIC,1398532.02,ASX Equities|ETFs|CFDs|Options|Managed Funds,5,2022-07-03,High
+CLT0028,Emma Ali,Silver,Surry Hills,WA,63567.58,ASX Equities|ETFs|Options,3,2021-12-05,Medium
+CLT0029,Charlie Li,Premium,North Sydney,WA,3165865.56,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2021-12-27,Medium
+CLT0030,Grace Ahmed,Gold,Parramatta,QLD,118580.17,ASX Equities|CFDs,2,2021-08-18,Medium
+CLT0031,Sophie Jones,Silver,Chatswood,SA,70565.86,US Equities|CFDs|Managed Funds,3,2021-01-06,Low
+CLT0032,Xin Smith,Silver,Fortitude Valley,SA,37789.31,ASX Equities|ETFs|Options|Managed Funds,4,2022-01-15,Medium
+CLT0033,Thomas Sharma,Silver,Randwick,SA,29878.87,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-11-08,High
+CLT0034,Olivia Zhou,Gold,Perth CBD,QLD,479554.21,ASX Equities|US Equities|ETFs,3,2021-10-16,Low
+CLT0035,Amelia Huang,Silver,Brisbane CBD,VIC,97422.4,ASX Equities|US Equities|ETFs,3,2022-01-25,High
+CLT0036,Charlotte Wilson,Silver,Sydney CBD,NSW,85629.8,ASX Equities|US Equities|Managed Funds,3,2021-01-22,Low
+CLT0037,Liang White,Gold,Bondi,NSW,221845.51,ASX Equities|US Equities,2,2020-07-15,Low
+CLT0038,Thomas Liu,Standard,Bondi,WA,3344.13,ASX Equities|US Equities,2,2022-08-15,High
+CLT0039,Rohan Liu,Silver,Surry Hills,WA,76317.48,ASX Equities|ETFs,2,2021-04-02,High
+CLT0040,Ella White,Silver,Manly,QLD,58011.44,ASX Equities|ETFs|Options|Managed Funds,4,2020-07-25,Medium
+CLT0041,Kai Zhang,Gold,North Sydney,VIC,148815.29,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-07-14,Low
+CLT0042,Jing Davies,Standard,Richmond,WA,12884.25,ASX Equities|Managed Funds,2,2020-10-05,Low
+CLT0043,Liang Sharma,Silver,Surry Hills,WA,27579.14,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2020-09-04,Medium
+CLT0044,Kai Taylor,Standard,North Sydney,QLD,22823.69,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-06-04,High
+CLT0045,Priya Smith,Silver,New Farm,NSW,44408.5,ASX Equities|ETFs,2,2022-01-02,Low
+CLT0046,Omar Wilson,Standard,Mosman,VIC,16900.53,ASX Equities|ETFs|CFDs|Options,4,2021-02-05,Low
+CLT0047,Emma Davies,Silver,Chatswood,SA,48378.33,ASX Equities|US Equities|ETFs,3,2022-04-23,Low
+CLT0048,Mia Brown,Premium,Randwick,SA,2840306.1,ASX Equities|US Equities|CFDs,3,2021-01-08,Low
+CLT0049,Jun Khan,Standard,Brisbane CBD,NSW,14121.05,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-05-02,Medium
+CLT0050,Anika Gupta,Silver,Brisbane CBD,WA,38864.08,ASX Equities|US Equities|ETFs,3,2020-08-06,Low
+CLT0051,Deepa Zhou,Silver,Richmond,QLD,97718.85,ASX Equities|US Equities|CFDs,3,2022-03-03,Medium
+CLT0052,Rohan Smith,Premium,Fortitude Valley,VIC,3988097.71,ASX Equities|US Equities|ETFs|CFDs,4,2022-05-30,High
+CLT0053,Ella White,Premium,Richmond,VIC,4727745.24,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-07-20,Medium
+CLT0054,Chloe Martin,Gold,Mosman,NSW,457930.94,ASX Equities|US Equities,2,2021-08-05,Medium
+CLT0055,Neha Zhou,Standard,Randwick,NSW,15349.6,ASX Equities|ETFs|CFDs,3,2020-11-02,Low
+CLT0056,Liam Patel,Standard,Brisbane CBD,NSW,23124.98,ASX Equities|US Equities|ETFs|CFDs,4,2021-11-28,Low
+CLT0057,Henry Li,Standard,Brisbane CBD,NSW,3123.82,ASX Equities|US Equities|CFDs|Managed Funds,4,2021-08-09,Medium
+CLT0058,Aisha Zhou,Silver,Subiaco,VIC,39698.71,ASX Equities|US Equities|ETFs|Options,4,2022-06-30,Medium
+CLT0059,Charlie Gupta,Standard,Newtown,VIC,2085.45,ASX Equities|US Equities|ETFs|Options,4,2021-09-05,Low
+CLT0060,Isla Davies,Gold,Randwick,WA,230132.13,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-04-01,Low
+CLT0061,Noah Tran,Premium,Manly,VIC,2249047.8,ASX Equities|ETFs,2,2022-03-07,Low
+CLT0062,Liang Martin,Premium,Fortitude Valley,SA,1721070.64,ASX Equities|CFDs|Managed Funds,3,2022-01-22,Low
+CLT0063,Deepa Lin,Silver,Sydney CBD,QLD,87155.31,ASX Equities|ETFs|CFDs|Options,4,2022-10-23,Low
+CLT0064,Arjun Williams,Silver,Brisbane CBD,QLD,51756.5,ASX Equities|CFDs,2,2022-06-06,Medium
+CLT0065,Rohan Jones,Silver,Fitzroy,NSW,46070.09,ASX Equities|US Equities|ETFs|CFDs,4,2022-08-17,Low
+CLT0066,Charlotte Huang,Gold,Southbank,SA,317078.43,ASX Equities|US Equities,2,2020-10-02,Low
+CLT0067,Oliver Patel,Standard,Subiaco,VIC,4382.18,ASX Equities|US Equities|ETFs|CFDs,4,2020-10-15,Medium
+CLT0068,Noah Yang,Standard,Randwick,SA,20252.73,ASX Equities|US Equities|Managed Funds,3,2022-11-18,Low
+CLT0069,Liam Ahmed,Standard,Parramatta,QLD,2789.22,US Equities|ETFs|CFDs,3,2021-07-26,Low
+CLT0070,Arjun Ahmed,Standard,Bondi,WA,24685.29,ASX Equities|US Equities|CFDs,3,2021-12-19,High
+CLT0071,Fang White,Silver,St Kilda,NSW,82918.36,ASX Equities|US Equities|Managed Funds,3,2021-05-16,Low
+CLT0072,Liam Huang,Gold,Perth CBD,QLD,179486.27,ASX Equities|Options,2,2020-08-24,Low
+CLT0073,Henry Yang,Standard,Manly,QLD,1132.53,ASX Equities|ETFs|CFDs,3,2021-09-08,High
+CLT0074,Arjun Ahmed,Silver,New Farm,NSW,86159.61,ASX Equities|CFDs,2,2022-09-11,Low
+CLT0075,Charlie Liu,Silver,Surry Hills,QLD,78014.3,ASX Equities|CFDs|Options,3,2021-01-01,Low
+CLT0076,Olivia Taylor,Standard,Surry Hills,NSW,18496.17,ASX Equities|US Equities|ETFs|CFDs,4,2020-09-08,Low
+CLT0077,James Nguyen,Silver,Fitzroy,QLD,82845.28,ASX Equities|ETFs|Options|Managed Funds,4,2021-01-02,Low
+CLT0078,Chloe Johnson,Silver,Richmond,WA,30553.35,ASX Equities|ETFs,2,2021-09-06,Low
+CLT0079,Deepa Ahmed,Premium,North Sydney,SA,2113095.78,ASX Equities|ETFs|Managed Funds,3,2021-11-30,Low
+CLT0080,Liam Patel,Standard,Chatswood,NSW,3780.86,ASX Equities|US Equities|CFDs|Options|Managed Funds,5,2022-02-12,High
+CLT0081,Anika Nguyen,Gold,Southbank,SA,445241.37,ASX Equities|US Equities|CFDs|Managed Funds,4,2021-04-18,Low
+CLT0082,Thomas Liu,Silver,Parramatta,VIC,71747.36,ASX Equities|ETFs|Managed Funds,3,2022-06-17,Low
+CLT0083,James Martin,Standard,New Farm,NSW,8941.55,ASX Equities,1,2021-01-09,Low
+CLT0084,Omar Nguyen,Silver,New Farm,QLD,29766.88,ASX Equities|US Equities|ETFs|CFDs,4,2021-01-13,Medium
+CLT0085,William Davies,Standard,Brisbane CBD,NSW,8463.58,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-09-29,Low
+CLT0086,Noah Nguyen,Premium,St Kilda,NSW,1963324.95,ASX Equities|US Equities,2,2022-07-17,High
+CLT0087,Hui Wu,Standard,Southbank,NSW,18510.55,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-02-19,Medium
+CLT0088,Jack Ali,Silver,Melbourne CBD,VIC,72816.81,ASX Equities|ETFs|CFDs,3,2022-07-30,Low
+CLT0089,Noah Ali,Standard,Subiaco,NSW,22293.11,ASX Equities|ETFs|CFDs|Managed Funds,4,2022-05-06,Medium
+CLT0090,Mia Lin,Gold,Melbourne CBD,NSW,288885.97,ASX Equities|ETFs|Options,3,2022-07-22,High
+CLT0091,Yan Huang,Gold,Mosman,SA,147837.7,ASX Equities|US Equities|ETFs|CFDs,4,2020-11-03,Low
+CLT0092,Charlie Yang,Premium,Fitzroy,NSW,3709601.54,ASX Equities|US Equities|CFDs,3,2021-01-27,Medium
+CLT0093,Neha Davies,Standard,Fitzroy,SA,19258.84,ASX Equities|US Equities|ETFs,3,2022-07-04,Low
+CLT0094,Isla Zhang,Silver,Melbourne CBD,WA,67095.79,ASX Equities,1,2020-12-14,Low
+CLT0095,George Williams,Silver,St Kilda,NSW,82822.54,ASX Equities|ETFs|CFDs|Managed Funds,4,2022-01-16,Medium
+CLT0096,Xin Ahmed,Standard,North Sydney,QLD,12851.09,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-07-22,Low
+CLT0097,Thomas Gupta,Silver,Manly,SA,64204.96,ASX Equities|US Equities|ETFs,3,2021-04-20,Low
+CLT0098,Grace Smith,Gold,Surry Hills,QLD,271016.41,ETFs|Options,2,2021-05-07,Low
+CLT0099,Oliver Williams,Standard,Fortitude Valley,VIC,1610.06,ASX Equities|US Equities|ETFs|Options,4,2021-12-20,Low
+CLT0100,Emma Gupta,Silver,Subiaco,NSW,33091.86,ASX Equities|Options|Managed Funds,3,2022-06-24,Low
+CLT0101,Thomas Davies,Silver,Perth CBD,WA,27357.19,ASX Equities|ETFs|CFDs|Managed Funds,4,2021-01-24,Low
+CLT0102,Sophie Davies,Silver,Melbourne CBD,NSW,72730.78,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2022-04-21,Low
+CLT0103,Liang Ahmed,Premium,North Sydney,WA,1914601.91,ASX Equities|US Equities|ETFs,3,2022-06-06,Medium
+CLT0104,Wei Taylor,Premium,Subiaco,WA,2788568.11,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2022-01-16,High
+CLT0105,Min White,Standard,Melbourne CBD,VIC,22781.6,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-09-03,High
+CLT0106,Mia Brown,Premium,Bondi,QLD,1621815.03,ASX Equities|ETFs,2,2021-06-07,Medium
+CLT0107,Vikram Liu,Gold,Perth CBD,SA,264153.17,ASX Equities|US Equities,2,2020-10-15,Medium
+CLT0108,Ravi Williams,Gold,Randwick,WA,402220.46,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2022-01-13,High
+CLT0109,Vikram Wu,Silver,North Sydney,WA,42159.86,ASX Equities|CFDs,2,2020-08-03,Low
+CLT0110,Min Kumar,Standard,Parramatta,SA,2847.52,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-05-24,Medium
+CLT0111,Jun Gupta,Silver,Melbourne CBD,SA,46731.36,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2020-12-08,Low
+CLT0112,Aisha Ahmed,Premium,Bondi,QLD,1225495.79,ASX Equities|US Equities|ETFs|CFDs,4,2021-12-25,Medium
+CLT0113,Rohan Li,Premium,Melbourne CBD,VIC,4683639.44,ASX Equities|ETFs|CFDs|Managed Funds,4,2021-12-09,Medium
+CLT0114,Chloe Taylor,Silver,Newtown,QLD,85609.03,ETFs|Managed Funds,2,2020-11-06,Medium
+CLT0115,Neha Jones,Standard,Melbourne CBD,SA,16201.69,US Equities|ETFs,2,2022-04-15,Low
+CLT0116,Hui Singh,Gold,Mosman,WA,448584.24,ASX Equities|ETFs|Managed Funds,3,2022-06-19,Low
+CLT0117,Hui Singh,Silver,Perth CBD,WA,85275.41,ASX Equities|US Equities|ETFs,3,2020-09-21,Medium
+CLT0118,Jack Patel,Silver,Brisbane CBD,QLD,38992.75,ASX Equities|US Equities|ETFs|CFDs,4,2021-11-06,Low
+CLT0119,Xin Williams,Silver,Mosman,WA,91941.92,ASX Equities|US Equities|ETFs|CFDs,4,2020-07-19,Low
+CLT0120,Charlie Khan,Standard,Melbourne CBD,VIC,13944.21,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-10-04,High
+CLT0121,Oliver Martin,Gold,Newtown,VIC,422976.06,ASX Equities,1,2020-08-05,Low
+CLT0122,Omar Liu,Silver,Parramatta,NSW,92206.85,ASX Equities|ETFs|CFDs|Options,4,2021-06-10,Medium
+CLT0123,Mia Lin,Standard,St Kilda,VIC,8632.08,ASX Equities|US Equities|ETFs|CFDs,4,2021-06-02,Low
+CLT0124,Priya Jones,Silver,Richmond,QLD,33253.89,ASX Equities|US Equities|ETFs,3,2021-11-28,Low
+CLT0125,Liam Jones,Gold,Southbank,SA,191174.07,ASX Equities|US Equities|ETFs|CFDs,4,2020-09-16,Low
+CLT0126,Kai Jones,Gold,Randwick,VIC,270843.12,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-08-04,Medium
+CLT0127,Charlotte Davies,Premium,Southbank,NSW,4181066.45,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-10-21,Low
+CLT0128,Olivia Yang,Standard,Brisbane CBD,QLD,21657.53,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-07-28,Low
+CLT0129,Charlie Williams,Standard,Melbourne CBD,QLD,1166.85,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-09-03,Low
+CLT0130,Xin Martin,Gold,North Sydney,NSW,304298.92,ASX Equities|US Equities|ETFs,3,2021-09-22,Medium
+CLT0131,William Wilson,Silver,Parramatta,VIC,56305.83,ASX Equities|CFDs,2,2021-06-25,Low
+CLT0132,Henry Lin,Standard,Bondi,SA,6330.59,ASX Equities|US Equities|ETFs|CFDs,4,2021-11-05,Low
+CLT0133,Sophie Gupta,Silver,Manly,WA,33989.9,ASX Equities|US Equities,2,2022-02-20,Low
+CLT0134,Yan Williams,Gold,Melbourne CBD,QLD,235046.07,ASX Equities|US Equities|ETFs,3,2020-12-22,Medium
+CLT0135,Ravi White,Standard,Chatswood,VIC,23629.83,ASX Equities|ETFs,2,2022-02-08,Low
+CLT0136,George Williams,Standard,Randwick,WA,8756.87,ASX Equities|US Equities|ETFs,3,2021-07-15,Low
+CLT0137,Kai Singh,Standard,Fortitude Valley,QLD,13450.97,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-06-12,Medium
+CLT0138,Thomas Huang,Gold,Bondi,QLD,381207.58,ASX Equities|US Equities|CFDs|Managed Funds,4,2021-05-17,Medium
+CLT0139,Rohan Martin,Gold,Bondi,QLD,245451.84,ASX Equities|ETFs|CFDs|Options|Managed Funds,5,2020-12-06,Low
+CLT0140,Deepa Jones,Silver,Sydney CBD,NSW,97883.66,ASX Equities|ETFs,2,2021-02-14,Low
+CLT0141,Anika Davies,Premium,Randwick,WA,4831012.83,ASX Equities|US Equities|ETFs|Options,4,2021-04-21,Medium
+CLT0142,Aisha Wilson,Gold,Melbourne CBD,QLD,200712.92,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-10-13,Medium
+CLT0143,Mia Wilson,Standard,Chatswood,NSW,12933.96,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-10-20,High
+CLT0144,Charlotte Gupta,Gold,Surry Hills,WA,220351.32,ASX Equities,1,2021-03-12,Low
+CLT0145,Jack Jones,Standard,Randwick,WA,7836.17,ASX Equities|US Equities|ETFs|Options,4,2022-01-21,Low
+CLT0146,Liang Wang,Silver,North Sydney,WA,27766.52,ASX Equities|US Equities|CFDs,3,2021-01-13,High
+CLT0147,Omar Brown,Premium,Bondi,NSW,3243039.5,ASX Equities|US Equities|ETFs|Options,4,2021-11-26,Medium
+CLT0148,William Wilson,Silver,Melbourne CBD,WA,62700.93,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-12-20,Medium
+CLT0149,Vikram Chen,Silver,Fortitude Valley,SA,28860.91,ASX Equities|ETFs|CFDs,3,2021-06-23,Low
+CLT0150,Oliver Zhou,Silver,Brisbane CBD,QLD,45898.48,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-01-30,Medium
+CLT0151,Fang Wilson,Standard,Mosman,NSW,22798.38,ASX Equities|US Equities|ETFs,3,2020-09-29,Medium
+CLT0152,Priya Ahmed,Silver,North Sydney,VIC,42967.14,ASX Equities|US Equities|ETFs,3,2022-05-21,Medium
+CLT0153,Sophie Zhou,Silver,Brisbane CBD,VIC,35867.12,ASX Equities|US Equities,2,2021-01-23,Medium
+CLT0154,Wei Yang,Standard,Southbank,SA,12746.87,ASX Equities|ETFs|CFDs|Options,4,2022-01-31,Low
+CLT0155,Noah Davies,Standard,North Sydney,QLD,24655.61,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-02-25,Medium
+CLT0156,Grace Wilson,Standard,Chatswood,SA,6809.33,ASX Equities|ETFs|Options,3,2021-09-06,Low
+CLT0157,Charlie Singh,Standard,Bondi,NSW,17131.25,ASX Equities|US Equities|ETFs|CFDs,4,2022-10-12,Low
+CLT0158,Wei Davies,Standard,North Sydney,NSW,19278.87,ASX Equities|Options,2,2022-06-24,High
+CLT0159,William Khan,Silver,Richmond,WA,42822.82,ASX Equities|CFDs|Managed Funds,3,2020-11-06,Low
+CLT0160,Anika Huang,Gold,Brisbane CBD,VIC,391286.54,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-02-09,Medium
+CLT0161,Min Ali,Standard,Randwick,SA,9826.8,ASX Equities|US Equities|Managed Funds,3,2022-05-19,Low
+CLT0162,Olivia Wilson,Silver,Brisbane CBD,QLD,72422.94,ASX Equities|Options,2,2021-03-17,Low
+CLT0163,Hui Kumar,Standard,Mosman,NSW,16204.71,ASX Equities|CFDs|Managed Funds,3,2021-11-05,Low
+CLT0164,Ella Wang,Silver,Subiaco,VIC,65183.1,ASX Equities|US Equities|Managed Funds,3,2022-06-22,Low
+CLT0165,Amelia Gupta,Gold,Mosman,SA,136115.91,ASX Equities|ETFs,2,2022-06-29,Low
+CLT0166,Charlotte Lin,Standard,New Farm,VIC,21047.26,ASX Equities|US Equities|CFDs,3,2021-09-01,Low
+CLT0167,Kai Wilson,Gold,Fortitude Valley,WA,228312.03,ASX Equities|US Equities|ETFs|CFDs,4,2021-09-06,High
+CLT0168,Henry Jones,Silver,St Kilda,QLD,38988.89,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2021-08-16,Low
+CLT0169,Jun Wang,Standard,Richmond,WA,1978.6,ASX Equities|US Equities|CFDs,3,2022-10-02,Low
+CLT0170,Anika Li,Standard,Fortitude Valley,VIC,15181.43,ASX Equities|CFDs|Managed Funds,3,2021-11-13,High
+CLT0171,Isla White,Standard,Fitzroy,QLD,17261.54,ASX Equities|ETFs,2,2022-11-29,Low
+CLT0172,Mia Johnson,Gold,Parramatta,NSW,106635.13,ASX Equities|US Equities|ETFs,3,2020-11-20,Low
+CLT0173,Jack Wilson,Silver,Fortitude Valley,QLD,63406.98,ASX Equities|US Equities|CFDs|Options|Managed Funds,5,2021-01-13,Low
+CLT0174,Neha White,Gold,St Kilda,QLD,190598.31,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-04-22,High
+CLT0175,Fang Ali,Gold,Fortitude Valley,QLD,358069.12,ASX Equities|ETFs|CFDs,3,2021-04-06,Medium
+CLT0176,Kai Tran,Silver,North Sydney,SA,38077.48,ASX Equities|ETFs,2,2022-01-29,Low
+CLT0177,George Wu,Silver,Newtown,NSW,76820.33,ASX Equities|US Equities|ETFs,3,2021-06-08,Low
+CLT0178,Amelia Ahmed,Gold,Melbourne CBD,QLD,254694.14,ASX Equities|US Equities|Managed Funds,3,2021-03-25,Medium
+CLT0179,Amelia Li,Standard,Mosman,SA,23481.52,US Equities|Options,2,2022-05-22,Low
+CLT0180,Priya Gupta,Gold,Melbourne CBD,VIC,155008.38,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-08-12,Low
+CLT0181,Ella Wilson,Silver,Newtown,QLD,50579.98,ASX Equities|ETFs,2,2021-05-05,Low
+CLT0182,Arjun Liu,Gold,Surry Hills,QLD,145389.41,ASX Equities|ETFs|CFDs,3,2022-03-26,Medium
+CLT0183,Henry Khan,Gold,North Sydney,NSW,469877.45,ASX Equities,1,2021-07-20,Medium
+CLT0184,Omar Tran,Silver,Brisbane CBD,WA,90800.45,ASX Equities|US Equities|ETFs|Options,4,2022-04-10,High
+CLT0185,Xin Ali,Premium,Surry Hills,NSW,1660737.32,ASX Equities|US Equities|ETFs|Options,4,2021-10-07,Low
+CLT0186,Liang Liu,Standard,Perth CBD,VIC,16839.62,ASX Equities|US Equities|CFDs,3,2022-03-31,Low
+CLT0187,Fang Wu,Standard,Brisbane CBD,NSW,20613.33,ASX Equities|US Equities|Options,3,2021-01-01,Low
+CLT0188,Neha Tran,Silver,North Sydney,VIC,66640.06,ASX Equities|US Equities|Managed Funds,3,2022-09-09,Medium
+CLT0189,William Taylor,Gold,Melbourne CBD,NSW,311860.23,ASX Equities|US Equities|ETFs,3,2021-05-01,High
+CLT0190,Fang Singh,Standard,New Farm,QLD,6804.45,ASX Equities|CFDs,2,2020-10-23,Medium
+CLT0191,Henry Chen,Silver,Subiaco,SA,31982.71,ETFs|Options,2,2020-09-14,Medium
+CLT0192,Fang Zhang,Standard,Surry Hills,SA,22533.18,ASX Equities|Options,2,2020-10-01,Low
+CLT0193,Noah Sharma,Silver,Richmond,QLD,92531.35,ASX Equities|US Equities|ETFs|CFDs,4,2021-03-09,Low
+CLT0194,Ravi Zhang,Silver,Chatswood,NSW,72482.61,ASX Equities|ETFs|CFDs,3,2022-01-21,Low
+CLT0195,Rohan Nguyen,Premium,Mosman,SA,2025634.06,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-03-31,Medium
+CLT0196,Priya Ali,Silver,Parramatta,QLD,51190.72,ASX Equities|US Equities|ETFs|CFDs,4,2022-06-12,Medium
+CLT0197,Omar Li,Gold,Melbourne CBD,WA,390382.27,ASX Equities|ETFs|CFDs|Options,4,2021-03-02,Low
+CLT0198,Liang Chen,Gold,Randwick,WA,458844.1,US Equities|ETFs|Options|Managed Funds,4,2021-02-04,Medium
+CLT0199,Anika Taylor,Standard,New Farm,NSW,22290.07,ASX Equities|ETFs|CFDs,3,2022-01-03,Medium
+CLT0200,Arjun Wilson,Standard,Randwick,VIC,19717.01,ASX Equities|CFDs,2,2020-12-07,Low
+CLT0201,Jun Wu,Gold,North Sydney,QLD,356812.66,ASX Equities|US Equities,2,2021-09-25,Low
+CLT0202,William Lin,Standard,Richmond,QLD,3019.36,ASX Equities|US Equities,2,2021-04-03,Medium
+CLT0203,Hui Li,Standard,Fitzroy,SA,4879.09,ASX Equities|US Equities|Managed Funds,3,2022-11-22,Low
+CLT0204,Jing Davies,Silver,Melbourne CBD,WA,92391.56,ASX Equities|US Equities|CFDs,3,2022-11-07,Low
+CLT0205,Thomas Smith,Standard,Melbourne CBD,NSW,15554.3,ASX Equities|US Equities|ETFs|CFDs,4,2021-12-11,Low
+CLT0206,Liang Patel,Silver,Surry Hills,VIC,25689.78,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-11-04,Low
+CLT0207,Grace Gupta,Silver,Parramatta,SA,32610.37,ASX Equities|ETFs|CFDs|Options|Managed Funds,5,2022-11-03,Low
+CLT0208,Wei Zhou,Premium,Richmond,SA,3485757.96,ASX Equities|US Equities|ETFs,3,2022-05-25,High
+CLT0209,George Singh,Silver,Bondi,QLD,25379.62,ASX Equities,1,2021-12-07,Low
+CLT0210,Arjun Patel,Premium,New Farm,VIC,1223636.23,ASX Equities|US Equities|ETFs,3,2022-05-29,Low
+CLT0211,Charlotte Khan,Silver,Richmond,SA,66155.03,ASX Equities|ETFs,2,2022-07-12,Low
+CLT0212,Isla Davies,Silver,North Sydney,QLD,76892.14,ASX Equities|ETFs|CFDs,3,2020-12-31,Low
+CLT0213,Anika Khan,Gold,Southbank,SA,360784.5,ASX Equities|Options|Managed Funds,3,2020-09-24,Low
+CLT0214,William Liu,Standard,Manly,QLD,6382.46,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-11-26,Low
+CLT0215,Xin Taylor,Standard,Subiaco,VIC,18092.3,ASX Equities|US Equities,2,2022-08-04,Low
+CLT0216,Ella Lin,Standard,Manly,SA,6693.98,ASX Equities|US Equities|ETFs,3,2020-08-30,Medium
+CLT0217,Liam White,Standard,Bondi,QLD,8809.59,ASX Equities|ETFs|CFDs|Options,4,2022-08-27,Medium
+CLT0218,George Li,Standard,Fortitude Valley,QLD,18915.79,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-01-09,Medium
+CLT0219,Kai Patel,Silver,Southbank,NSW,73722.47,US Equities|ETFs,2,2021-08-24,High
+CLT0220,Arjun Ali,Standard,Melbourne CBD,NSW,21381.36,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-09-19,Low
+CLT0221,Charlotte Kumar,Premium,Bondi,QLD,3459258.02,ASX Equities|US Equities|CFDs|Options,4,2020-07-29,Medium
+CLT0222,Chloe Sharma,Gold,Mosman,WA,327323.44,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-02-25,High
+CLT0223,Min Khan,Silver,Chatswood,WA,32025.61,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-12-01,Medium
+CLT0224,Liam Patel,Silver,Bondi,NSW,52578.69,ASX Equities|ETFs|CFDs|Managed Funds,4,2022-04-12,Low
+CLT0225,Yan Ahmed,Silver,Newtown,NSW,44890.18,ASX Equities|US Equities|ETFs,3,2021-02-05,Low
+CLT0226,George White,Standard,New Farm,SA,6855.75,ASX Equities|US Equities|CFDs|Options|Managed Funds,5,2022-07-29,Low
+CLT0227,Charlotte Sharma,Silver,Richmond,QLD,97975.79,ASX Equities|US Equities|Options,3,2020-09-26,Medium
+CLT0228,James Wang,Silver,Melbourne CBD,VIC,54482.33,US Equities|ETFs,2,2020-09-11,Medium
+CLT0229,Henry Smith,Silver,Manly,VIC,91903.49,ASX Equities|Managed Funds,2,2021-09-28,High
+CLT0230,Anika Wu,Premium,Subiaco,VIC,3340123.82,ASX Equities|US Equities|ETFs,3,2020-09-15,Low
+CLT0231,Henry Davies,Gold,St Kilda,VIC,417924.52,ASX Equities|ETFs|CFDs,3,2021-06-27,Low
+CLT0232,James Kumar,Premium,Bondi,NSW,2761866.92,ASX Equities|ETFs|Managed Funds,3,2021-09-14,Low
+CLT0233,Thomas Gupta,Gold,Sydney CBD,QLD,330761.55,ASX Equities|ETFs|CFDs,3,2021-06-15,High
+CLT0234,Deepa Taylor,Standard,Southbank,VIC,12820.42,ASX Equities|ETFs|Managed Funds,3,2022-09-28,Low
+CLT0235,William Yang,Gold,Southbank,WA,178097.2,ASX Equities|US Equities|CFDs|Managed Funds,4,2021-04-24,Low
+CLT0236,Wei Martin,Standard,Parramatta,SA,18338.85,ASX Equities|CFDs,2,2022-10-27,Low
+CLT0237,Ella Gupta,Silver,Randwick,QLD,46057.93,ASX Equities|Options,2,2022-10-10,Low
+CLT0238,Arjun Gupta,Premium,Newtown,SA,609421.85,ASX Equities|US Equities|ETFs,3,2021-11-20,Low
+CLT0239,Min Smith,Standard,Richmond,QLD,16491.34,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-11-26,Low
+CLT0240,Isla Nguyen,Premium,Fortitude Valley,WA,1296998.06,ASX Equities|CFDs|Options|Managed Funds,4,2022-04-03,Low
+CLT0241,Xin Singh,Standard,Bondi,VIC,23571.01,ASX Equities|US Equities|ETFs|Options,4,2020-10-28,Low
+CLT0242,Liam Gupta,Gold,Perth CBD,NSW,481571.43,ASX Equities|ETFs|Options,3,2020-09-03,High
+CLT0243,Thomas Williams,Gold,Surry Hills,QLD,465945.76,ASX Equities|US Equities|ETFs,3,2021-08-12,Low
+CLT0244,Jack Singh,Standard,Randwick,QLD,9883.81,ASX Equities|ETFs,2,2022-10-22,Medium
+CLT0245,Thomas Smith,Standard,North Sydney,VIC,1370.96,ASX Equities|US Equities|ETFs|CFDs|Options,5,2021-10-14,Low
+CLT0246,Henry Johnson,Gold,Fitzroy,VIC,471327.43,ASX Equities|ETFs|Managed Funds,3,2021-11-16,Medium
+CLT0247,Liang Yang,Premium,Sydney CBD,WA,2426828.67,ASX Equities|US Equities|ETFs|CFDs,4,2020-08-26,High
+CLT0248,Ella Yang,Silver,St Kilda,SA,97499.11,ASX Equities|US Equities|ETFs|CFDs,4,2022-04-27,Low
+CLT0249,Oliver Li,Silver,Southbank,WA,97271.5,ASX Equities|US Equities,2,2021-11-05,Low
+CLT0250,Grace Jones,Silver,Brisbane CBD,SA,88975.71,ASX Equities|US Equities|ETFs|CFDs|Options,5,2021-05-02,Low
+CLT0251,Jack Gupta,Silver,Mosman,SA,47083.67,US Equities|ETFs|CFDs,3,2022-04-08,Medium
+CLT0252,Jing Tran,Standard,Perth CBD,NSW,10242.35,ASX Equities|ETFs|CFDs,3,2021-12-04,Medium
+CLT0253,Chloe Taylor,Standard,Brisbane CBD,NSW,21427.28,ASX Equities|US Equities|ETFs,3,2021-04-30,Low
+CLT0254,Olivia Tran,Premium,Melbourne CBD,NSW,1926149.02,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-04-22,Low
+CLT0255,Liang Lin,Premium,Chatswood,QLD,1262717.36,ASX Equities,1,2022-07-10,Medium
+CLT0256,Rohan Kumar,Gold,Subiaco,QLD,322720.5,ASX Equities|US Equities|ETFs,3,2022-06-24,Low
+CLT0257,Deepa Li,Gold,Perth CBD,NSW,474461.91,ASX Equities|ETFs|CFDs|Options,4,2022-06-06,Medium
+CLT0258,Mia Wang,Gold,Melbourne CBD,VIC,378411.92,US Equities|ETFs|Options,3,2020-08-26,Low
+CLT0259,Henry Wang,Silver,Manly,NSW,67754.59,ASX Equities|CFDs|Options|Managed Funds,4,2020-08-13,High
+CLT0260,Charlie Khan,Standard,Brisbane CBD,SA,3332.24,ASX Equities,1,2021-09-10,Low
+CLT0261,Min Taylor,Silver,Richmond,VIC,71125.54,ASX Equities|ETFs|CFDs|Options|Managed Funds,5,2022-06-19,Medium
+CLT0262,Aisha Nguyen,Standard,St Kilda,VIC,24761.29,ASX Equities,1,2022-08-29,Low
+CLT0263,Charlie Jones,Premium,Richmond,SA,1130378.07,ASX Equities|US Equities|Managed Funds,3,2022-05-22,Low
+CLT0264,Oliver Johnson,Silver,Surry Hills,QLD,63874.72,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-10-08,Low
+CLT0265,Olivia Wang,Standard,Richmond,QLD,22056.95,ASX Equities|US Equities|ETFs|Options,4,2022-08-06,Low
+CLT0266,George Singh,Gold,Southbank,SA,396307.45,ASX Equities|US Equities|ETFs|CFDs,4,2021-09-08,Low
+CLT0267,Priya Lin,Silver,Mosman,WA,77276.18,ASX Equities|CFDs,2,2022-04-14,Medium
+CLT0268,Yan Taylor,Gold,Surry Hills,VIC,380993.63,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-12-01,Low
+CLT0269,Wei Tran,Standard,Parramatta,NSW,9627.79,ASX Equities|ETFs|Options,3,2021-09-25,Low
+CLT0270,Jun Brown,Silver,St Kilda,VIC,47019.39,ASX Equities|US Equities|CFDs,3,2022-01-03,Low
+CLT0271,Jing Nguyen,Gold,St Kilda,QLD,423744.46,US Equities|ETFs,2,2020-10-17,Medium
+CLT0272,Liang Nguyen,Silver,Melbourne CBD,VIC,85758.5,ASX Equities|US Equities|ETFs,3,2021-03-19,Low
+CLT0273,Charlie Ahmed,Premium,Mosman,VIC,4401825.43,ASX Equities|US Equities|CFDs,3,2022-03-02,Low
+CLT0274,Jun Sharma,Gold,Brisbane CBD,SA,465296.22,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-10-01,Medium
+CLT0275,Deepa Smith,Standard,Surry Hills,VIC,13272.22,ASX Equities|US Equities|ETFs|CFDs,4,2021-06-23,Medium
+CLT0276,Ravi Li,Standard,Chatswood,NSW,13036.39,ASX Equities|US Equities|Options,3,2022-10-04,Low
+CLT0277,George Davies,Gold,Sydney CBD,WA,419318.07,ASX Equities|ETFs|CFDs|Options,4,2021-09-02,Low
+CLT0278,Oliver Ahmed,Premium,Sydney CBD,WA,3424837.69,ETFs|Options,2,2020-09-25,High
+CLT0279,Grace Zhang,Standard,Richmond,QLD,17847.21,ASX Equities|US Equities|ETFs,3,2021-03-27,Medium
+CLT0280,Hui Wu,Silver,Subiaco,SA,84684.45,ASX Equities|ETFs|CFDs,3,2022-01-27,Low
+CLT0281,Chloe Johnson,Gold,Bondi,SA,456002.14,ASX Equities|ETFs|Options,3,2021-07-27,Medium
+CLT0282,Arjun Davies,Standard,Manly,WA,9111.88,ASX Equities|ETFs|CFDs|Options|Managed Funds,5,2020-08-30,High
+CLT0283,Priya Tran,Silver,Southbank,SA,53168.72,ASX Equities|US Equities|ETFs|Options,4,2021-04-14,Medium
+CLT0284,Olivia Singh,Gold,Melbourne CBD,NSW,137592.78,ASX Equities|US Equities|ETFs|CFDs|Options,5,2021-01-28,Low
+CLT0285,Jack Ahmed,Gold,Perth CBD,SA,331312.06,ASX Equities|ETFs|Managed Funds,3,2022-01-22,Low
+CLT0286,Liam Johnson,Standard,Melbourne CBD,WA,1862.61,ASX Equities|ETFs|CFDs|Options,4,2022-05-17,Low
+CLT0287,Wei Patel,Standard,North Sydney,NSW,12174.35,ASX Equities|ETFs|CFDs,3,2021-08-21,High
+CLT0288,Xin Li,Silver,St Kilda,WA,65698.35,ASX Equities|ETFs|Options,3,2020-10-01,Low
+CLT0289,James Patel,Silver,Mosman,VIC,46490.59,ASX Equities|Managed Funds,2,2022-05-12,Low
+CLT0290,Kai Sharma,Silver,Fortitude Valley,SA,69312.49,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-07-23,Low
+CLT0291,Liang Smith,Silver,Mosman,VIC,27287.52,US Equities|CFDs|Options,3,2020-12-29,Low
+CLT0292,Sophie Gupta,Standard,New Farm,SA,1896.36,ASX Equities|US Equities|ETFs,3,2020-11-11,Low
+CLT0293,Sophie Yang,Premium,Bondi,VIC,4201702.52,ASX Equities|ETFs|CFDs|Managed Funds,4,2021-01-24,High
+CLT0294,Charlie Huang,Silver,Subiaco,NSW,52014.3,ASX Equities|US Equities|ETFs,3,2022-01-28,Medium
+CLT0295,Ella Taylor,Gold,North Sydney,SA,150824.21,ASX Equities|US Equities|ETFs|Options,4,2021-07-11,Medium
+CLT0296,Noah Williams,Silver,Fortitude Valley,NSW,64168.24,ASX Equities|US Equities|ETFs,3,2021-07-28,Low
+CLT0297,William Ahmed,Standard,Randwick,QLD,19479.85,ASX Equities|US Equities|CFDs|Options,4,2022-03-15,Low
+CLT0298,Min Wang,Standard,Fitzroy,SA,6179.7,ASX Equities|CFDs|Options,3,2020-11-06,Low
+CLT0299,Priya Ali,Gold,St Kilda,VIC,349156.19,ASX Equities|US Equities|ETFs|Options,4,2021-11-16,Medium
+CLT0300,Yan Taylor,Premium,Subiaco,WA,884063.59,ETFs,1,2022-10-03,Medium
+CLT0301,Yan Jones,Standard,Parramatta,QLD,2240.36,ASX Equities,1,2021-01-01,Medium
+CLT0302,Neha Huang,Silver,Subiaco,NSW,64851.6,ASX Equities|CFDs,2,2021-01-07,Low
+CLT0303,Jack Smith,Silver,Surry Hills,SA,65547.63,ASX Equities|ETFs,2,2021-07-27,Medium
+CLT0304,Fang Li,Standard,Mosman,NSW,16298.32,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-06-16,High
+CLT0305,Liang Zhang,Silver,North Sydney,SA,79456.85,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-08-31,Medium
+CLT0306,Min Wang,Silver,North Sydney,VIC,98188.91,ASX Equities|ETFs|Options,3,2020-09-13,Medium
+CLT0307,Isla Smith,Standard,Melbourne CBD,QLD,13391.21,ASX Equities|US Equities|ETFs|Options,4,2020-10-08,Low
+CLT0308,Jun Brown,Standard,Manly,SA,8750.96,ASX Equities|US Equities|ETFs,3,2022-02-07,High
+CLT0309,Vikram Brown,Gold,Fitzroy,WA,418074.48,ASX Equities|ETFs|CFDs|Managed Funds,4,2021-10-26,Low
+CLT0310,Ravi Gupta,Silver,Surry Hills,SA,45312.42,US Equities,1,2022-07-18,High
+CLT0311,Mia Martin,Gold,Richmond,QLD,275588.57,ASX Equities,1,2022-08-18,Medium
+CLT0312,Wei Kumar,Standard,New Farm,VIC,2882.95,ASX Equities,1,2022-07-19,Low
+CLT0313,Anika Kumar,Gold,Melbourne CBD,NSW,110140.3,ASX Equities|ETFs|Managed Funds,3,2022-02-08,Medium
+CLT0314,Xin Ali,Standard,Sydney CBD,SA,24103.56,ASX Equities|ETFs|Managed Funds,3,2021-04-15,Medium
+CLT0315,Jack Kumar,Premium,Randwick,VIC,4261910.54,ASX Equities|US Equities|CFDs|Managed Funds,4,2022-10-09,Low
+CLT0316,Fang White,Standard,Fortitude Valley,QLD,17703.38,ASX Equities|ETFs|Options,3,2020-08-21,Low
+CLT0317,Sophie Johnson,Silver,Subiaco,WA,55671.47,ASX Equities|CFDs|Managed Funds,3,2021-11-07,Low
+CLT0318,Charlotte Davies,Standard,Fitzroy,VIC,5159.06,ASX Equities|US Equities|ETFs|Options,4,2020-12-11,High
+CLT0319,Sophie Smith,Standard,Melbourne CBD,WA,4754.49,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2022-06-08,Low
+CLT0320,Deepa Wu,Standard,Southbank,NSW,7005.83,ASX Equities|US Equities|Managed Funds,3,2022-06-28,Low
+CLT0321,Jing White,Standard,Newtown,QLD,14181.44,US Equities|CFDs,2,2022-04-21,Low
+CLT0322,Jing Liu,Gold,Mosman,SA,385838.37,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-10-23,Low
+CLT0323,Ella Smith,Standard,Fortitude Valley,QLD,16844.74,ASX Equities|US Equities,2,2022-10-23,Low
+CLT0324,Anika Wu,Silver,Sydney CBD,NSW,45995.04,ASX Equities|ETFs|Managed Funds,3,2021-07-22,Low
+CLT0325,Xin Patel,Gold,Parramatta,VIC,481946.11,ASX Equities|US Equities|ETFs,3,2022-04-28,Medium
+CLT0326,Sophie Zhang,Premium,Richmond,WA,3820536.13,ASX Equities|US Equities|Managed Funds,3,2022-10-25,Medium
+CLT0327,William Kumar,Silver,Parramatta,QLD,66576.55,ASX Equities|US Equities|ETFs|Options,4,2022-11-15,Low
+CLT0328,Oliver Yang,Standard,Surry Hills,SA,15681.3,ASX Equities|ETFs,2,2020-09-18,Low
+CLT0329,Hui Smith,Gold,New Farm,SA,267840.02,ASX Equities|US Equities|CFDs,3,2020-09-08,Medium
+CLT0330,Jing Johnson,Gold,St Kilda,SA,199092.4,ASX Equities|US Equities|CFDs,3,2021-04-25,Low
+CLT0331,Rohan Liu,Gold,New Farm,NSW,242389.07,ASX Equities|US Equities|ETFs,3,2021-03-11,Low
+CLT0332,Ella Zhou,Gold,Parramatta,VIC,403138.44,ASX Equities|US Equities|CFDs|Managed Funds,4,2022-08-24,Low
+CLT0333,Emma Smith,Gold,Melbourne CBD,VIC,105757.4,ASX Equities|ETFs,2,2021-03-11,Low
+CLT0334,Jing Gupta,Standard,Randwick,WA,3785.74,ASX Equities|ETFs,2,2021-02-14,Medium
+CLT0335,Henry Sharma,Silver,Parramatta,NSW,28450.2,ASX Equities|US Equities|Options,3,2021-03-21,Low
+CLT0336,Anika Yang,Standard,Bondi,QLD,1977.49,ASX Equities|US Equities|ETFs,3,2020-08-22,Medium
+CLT0337,Mia Ahmed,Silver,Subiaco,VIC,89159.54,ASX Equities|US Equities|ETFs,3,2021-04-08,High
+CLT0338,Jing Jones,Standard,Mosman,WA,17887.79,ASX Equities|ETFs,2,2022-06-22,Low
+CLT0339,William Jones,Gold,Melbourne CBD,NSW,289669.53,ASX Equities|US Equities|CFDs,3,2022-04-07,Low
+CLT0340,Vikram Patel,Standard,Parramatta,SA,3348.02,ASX Equities|ETFs,2,2020-08-05,Low
+CLT0341,Ravi Nguyen,Gold,Bondi,WA,296646.35,ASX Equities|US Equities,2,2022-04-18,High
+CLT0342,Jun Ali,Gold,Melbourne CBD,NSW,289388.71,ASX Equities|US Equities|ETFs,3,2021-02-12,Low
+CLT0343,Liam Patel,Silver,Fortitude Valley,NSW,37990.14,ASX Equities|ETFs|CFDs|Options,4,2022-05-01,Low
+CLT0344,Ella Williams,Standard,Newtown,WA,11412.44,ASX Equities|US Equities|Managed Funds,3,2022-06-15,Low
+CLT0345,Ravi Martin,Silver,Surry Hills,QLD,54887.86,ASX Equities|ETFs|Managed Funds,3,2021-07-27,Low
+CLT0346,Jun Khan,Standard,Bondi,SA,15780.4,ASX Equities|US Equities|ETFs|CFDs,4,2022-09-23,Medium
+CLT0347,Aisha Wu,Premium,Sydney CBD,WA,3357921.43,ASX Equities|ETFs|Options,3,2021-03-13,Low
+CLT0348,Deepa Brown,Silver,St Kilda,VIC,28397.8,ASX Equities|US Equities,2,2022-10-19,Low
+CLT0349,Deepa Huang,Gold,Chatswood,SA,249845.05,ASX Equities|ETFs|CFDs,3,2022-09-08,Medium
+CLT0350,Anika Zhang,Premium,Perth CBD,QLD,3316369.62,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2020-12-28,Medium
+CLT0351,Sophie Davies,Silver,Perth CBD,QLD,62735.22,ASX Equities|US Equities,2,2021-10-22,High
+CLT0352,Amelia Huang,Standard,Richmond,QLD,21555.76,ASX Equities|CFDs|Managed Funds,3,2022-07-14,Low
+CLT0353,Aisha Zhang,Standard,Parramatta,NSW,16808.65,ASX Equities|US Equities|CFDs|Options|Managed Funds,5,2021-01-01,Medium
+CLT0354,Aisha Jones,Gold,Surry Hills,WA,165173.77,ASX Equities|US Equities,2,2021-03-19,Low
+CLT0355,Omar Taylor,Silver,North Sydney,QLD,30292.66,ASX Equities|US Equities|ETFs,3,2021-01-29,Low
+CLT0356,James Sharma,Gold,Parramatta,NSW,356967.71,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-06-24,Low
+CLT0357,Liang Lin,Silver,Sydney CBD,QLD,26988.35,ASX Equities|US Equities|CFDs|Managed Funds,4,2021-05-09,Medium
+CLT0358,Deepa Martin,Gold,Fitzroy,WA,334310.23,ASX Equities|US Equities,2,2021-05-09,Low
+CLT0359,Sophie Williams,Silver,Richmond,VIC,95517.27,ASX Equities|ETFs,2,2020-10-18,Medium
+CLT0360,Liang Singh,Silver,Melbourne CBD,NSW,68160.56,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-01-13,Low
+CLT0361,Arjun Sharma,Silver,Newtown,VIC,54112.74,ASX Equities|ETFs,2,2022-01-15,Low
+CLT0362,George Singh,Standard,Brisbane CBD,SA,16438.92,ASX Equities|CFDs|Managed Funds,3,2022-05-05,High
+CLT0363,Grace Yang,Premium,Surry Hills,SA,2562138.01,ASX Equities|US Equities|ETFs,3,2022-10-20,High
+CLT0364,Olivia Liu,Gold,Chatswood,SA,318246.72,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2021-04-21,Low
+CLT0365,Sophie White,Silver,Manly,WA,95609.86,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-11-20,Medium
+CLT0366,Olivia Lin,Standard,Bondi,SA,10266.46,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-05-28,Low
+CLT0367,Noah Yang,Silver,Sydney CBD,VIC,97089.29,ASX Equities|US Equities|ETFs|CFDs|Options,5,2020-11-24,Medium
+CLT0368,Jack Li,Silver,Chatswood,VIC,92901.3,ASX Equities|US Equities|ETFs|Options,4,2020-07-16,Low
+CLT0369,Sophie Wang,Premium,Sydney CBD,WA,1381060.11,ASX Equities|US Equities|CFDs,3,2021-08-02,Medium
+CLT0370,Ravi Yang,Gold,Fitzroy,NSW,127744.52,ASX Equities|US Equities|ETFs|CFDs,4,2021-03-22,High
+CLT0371,Liang Ahmed,Silver,Parramatta,NSW,32558.35,ETFs,1,2021-02-24,Low
+CLT0372,Hui Sharma,Gold,Perth CBD,SA,107288.73,ASX Equities|ETFs|CFDs,3,2022-01-12,Low
+CLT0373,Amelia Taylor,Standard,Richmond,NSW,3266.63,ASX Equities|US Equities|ETFs|CFDs,4,2022-05-28,Low
+CLT0374,Noah Williams,Premium,Richmond,QLD,3573530.48,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2021-08-05,High
+CLT0375,Wei Ahmed,Gold,Brisbane CBD,WA,128475.46,ASX Equities|US Equities|CFDs,3,2021-09-05,Medium
+CLT0376,Deepa Zhang,Standard,Fortitude Valley,SA,8655.42,ASX Equities|US Equities,2,2022-02-27,Low
+CLT0377,Neha Khan,Gold,Bondi,QLD,437950.12,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2021-05-29,Low
+CLT0378,Isla Ali,Gold,Sydney CBD,SA,109308.77,ASX Equities|ETFs|CFDs|Managed Funds,4,2020-12-28,Low
+CLT0379,George Zhang,Silver,Mosman,SA,86085.14,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-05-07,Low
+CLT0380,Henry Taylor,Standard,Bondi,QLD,7764.51,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-08-28,High
+CLT0381,Olivia Brown,Premium,Randwick,QLD,1031741.72,ASX Equities|ETFs|CFDs|Options,4,2021-08-26,Low
+CLT0382,Hui Liu,Gold,North Sydney,QLD,378694.87,ASX Equities|US Equities|ETFs|CFDs,4,2022-11-24,Low
+CLT0383,Fang Khan,Premium,Sydney CBD,NSW,3330242.81,ASX Equities|ETFs|Options,3,2022-07-06,Medium
+CLT0384,Neha Singh,Standard,Newtown,WA,22059.33,ASX Equities|US Equities|CFDs,3,2021-11-03,Medium
+CLT0385,Chloe Johnson,Silver,Southbank,NSW,80130.33,ASX Equities|Options,2,2022-01-06,High
+CLT0386,Mia Smith,Standard,North Sydney,SA,20283.54,ASX Equities|US Equities|ETFs,3,2022-08-09,Low
+CLT0387,Jack Jones,Standard,Southbank,VIC,7768.83,ASX Equities|ETFs|Managed Funds,3,2021-04-01,Low
+CLT0388,Charlotte Smith,Standard,Richmond,QLD,5258.55,ASX Equities|US Equities|ETFs,3,2022-07-27,Medium
+CLT0389,Jing Chen,Standard,Fitzroy,QLD,19014.75,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-10-23,Low
+CLT0390,Ravi Li,Standard,Surry Hills,NSW,20364.03,ASX Equities|US Equities|ETFs,3,2021-05-14,Medium
+CLT0391,Arjun Gupta,Silver,New Farm,VIC,99287.89,ASX Equities|ETFs,2,2021-03-07,Low
+CLT0392,William Johnson,Silver,Chatswood,WA,55946.33,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-02-14,Low
+CLT0393,Aisha Kumar,Gold,Parramatta,NSW,248807.23,ASX Equities|ETFs|Options,3,2021-02-13,Low
+CLT0394,Jun Khan,Standard,Southbank,NSW,19633.91,ASX Equities|ETFs,2,2021-07-17,Low
+CLT0395,Isla Wu,Standard,Richmond,VIC,9179.28,ASX Equities|ETFs|CFDs|Managed Funds,4,2022-10-22,Low
+CLT0396,Jing Singh,Gold,Fitzroy,WA,472302.93,ASX Equities|US Equities|CFDs|Options,4,2021-04-28,Medium
+CLT0397,Wei Wu,Standard,Melbourne CBD,QLD,21601.91,ASX Equities|US Equities|ETFs,3,2022-06-01,Low
+CLT0398,Sophie Wang,Silver,Fitzroy,WA,57174.55,ASX Equities|ETFs|CFDs,3,2020-08-09,Medium
+CLT0399,Isla Johnson,Standard,Melbourne CBD,NSW,19020.91,US Equities|ETFs|Managed Funds,3,2022-10-28,Low
+CLT0400,Jing Wilson,Standard,Bondi,QLD,19109.03,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-08-12,High
+CLT0401,Wei Ali,Silver,Brisbane CBD,VIC,32734.29,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-04-08,Medium
+CLT0402,George Gupta,Silver,North Sydney,QLD,92691.47,ASX Equities|ETFs|CFDs,3,2020-12-13,High
+CLT0403,Fang Jones,Gold,Randwick,SA,302100.95,ASX Equities|US Equities,2,2021-10-02,Medium
+CLT0404,Aisha Lin,Premium,Fortitude Valley,NSW,4219058.6,ASX Equities|ETFs,2,2022-07-02,Low
+CLT0405,Liang Huang,Gold,St Kilda,VIC,228019.84,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-10-25,Low
+CLT0406,Henry Martin,Standard,St Kilda,QLD,22492.56,ASX Equities|ETFs|Managed Funds,3,2022-05-14,Low
+CLT0407,Chloe Taylor,Silver,Southbank,SA,54190.13,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-08-09,Medium
+CLT0408,George Brown,Standard,North Sydney,VIC,1260.1,ASX Equities|US Equities|CFDs,3,2021-03-04,Medium
+CLT0409,Amelia Sharma,Standard,New Farm,VIC,22729.17,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2020-08-02,High
+CLT0410,Neha Jones,Gold,Manly,VIC,136514.67,ASX Equities,1,2022-03-13,Low
+CLT0411,Hui Ahmed,Premium,Chatswood,NSW,1936911.37,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2020-12-19,Low
+CLT0412,Anika Williams,Gold,Surry Hills,VIC,480024.79,ASX Equities|US Equities|CFDs,3,2021-11-02,High
+CLT0413,Jing Singh,Silver,Southbank,QLD,96295.54,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2020-12-03,Low
+CLT0414,Rohan Martin,Silver,Mosman,VIC,68007.84,ASX Equities|US Equities|ETFs|CFDs,4,2021-07-07,Low
+CLT0415,Mia Lin,Gold,Bondi,WA,352734.88,ASX Equities|US Equities|Managed Funds,3,2022-07-15,Low
+CLT0416,Liam Davies,Standard,Fortitude Valley,VIC,11762.69,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-12-30,High
+CLT0417,Thomas Taylor,Silver,Melbourne CBD,VIC,46990.81,ASX Equities|CFDs,2,2020-10-05,High
+CLT0418,Noah Gupta,Standard,Newtown,NSW,8887.95,US Equities,1,2021-10-05,Medium
+CLT0419,George Kumar,Gold,Brisbane CBD,VIC,369007.38,ASX Equities|ETFs|Options|Managed Funds,4,2021-03-16,Low
+CLT0420,Jun Gupta,Silver,Sydney CBD,QLD,81428.09,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-12-03,Medium
+CLT0421,Arjun Kumar,Standard,Melbourne CBD,WA,19997.9,ETFs,1,2021-01-14,Low
+CLT0422,Aisha Wu,Standard,Fortitude Valley,NSW,19950.84,ASX Equities|ETFs|CFDs,3,2020-09-29,Low
+CLT0423,Fang Huang,Silver,North Sydney,VIC,31840.46,ASX Equities|ETFs|Managed Funds,3,2020-08-08,Low
+CLT0424,Noah Liu,Gold,Fitzroy,NSW,297768.12,ASX Equities|US Equities|ETFs|CFDs,4,2022-01-25,Low
+CLT0425,Kai Lin,Standard,Newtown,WA,2381.41,ASX Equities|ETFs|CFDs|Managed Funds,4,2020-09-26,Low
+CLT0426,Hui Williams,Premium,Fortitude Valley,WA,2972879.97,ASX Equities|ETFs|CFDs|Options,4,2021-02-06,Low
+CLT0427,Noah Taylor,Standard,Bondi,VIC,11596.73,ASX Equities|US Equities|ETFs,3,2021-03-16,High
+CLT0428,Charlotte Smith,Standard,Subiaco,QLD,22304.9,ASX Equities|ETFs|Options|Managed Funds,4,2022-01-21,Low
+CLT0429,Jun Liu,Premium,Parramatta,SA,2079117.56,ASX Equities|US Equities|CFDs,3,2021-07-10,Low
+CLT0430,Jing Jones,Silver,Bondi,NSW,33780.03,ASX Equities|CFDs|Options|Managed Funds,4,2021-05-21,Low
+CLT0431,Aisha Lin,Silver,New Farm,VIC,35724.38,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-01-31,High
+CLT0432,Xin Khan,Standard,New Farm,NSW,19276.26,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-11-29,Medium
+CLT0433,Deepa Sharma,Gold,Fortitude Valley,NSW,347287.23,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2020-12-21,Low
+CLT0434,Jing Tran,Silver,Bondi,SA,32584.2,US Equities|ETFs|CFDs,3,2020-09-16,Medium
+CLT0435,Thomas Smith,Silver,Fitzroy,NSW,31308.01,ASX Equities|CFDs|Managed Funds,3,2021-02-23,Low
+CLT0436,Charlotte Kumar,Standard,Randwick,QLD,17823.26,US Equities|ETFs|Managed Funds,3,2021-03-12,Low
+CLT0437,Oliver Khan,Standard,Surry Hills,VIC,2746.31,ASX Equities|ETFs|CFDs,3,2021-07-02,Low
+CLT0438,Anika Nguyen,Gold,Melbourne CBD,WA,428744.02,ASX Equities|US Equities|ETFs|CFDs|Options,5,2021-01-13,Low
+CLT0439,Deepa Singh,Standard,Melbourne CBD,QLD,17949.81,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-11-02,Low
+CLT0440,Aisha Brown,Premium,Randwick,QLD,866069.51,ASX Equities|ETFs,2,2020-07-25,Low
+CLT0441,Thomas Wang,Standard,North Sydney,VIC,3036.11,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-09-05,Low
+CLT0442,Chloe Gupta,Standard,Melbourne CBD,VIC,24679.35,ASX Equities|ETFs|CFDs,3,2022-11-07,Low
+CLT0443,James Davies,Standard,North Sydney,SA,9982.5,ASX Equities|US Equities,2,2021-06-22,Low
+CLT0444,Amelia Chen,Standard,Newtown,VIC,9895.41,ASX Equities|CFDs,2,2022-10-16,Low
+CLT0445,Ravi Brown,Gold,Newtown,SA,425119.83,ASX Equities|US Equities|ETFs|CFDs|Options,5,2020-10-02,Low
+CLT0446,Anika Liu,Silver,North Sydney,VIC,96043.64,ASX Equities|ETFs|CFDs,3,2022-07-11,Low
+CLT0447,Yan Zhou,Premium,Southbank,QLD,4937004.79,ASX Equities|US Equities|ETFs|CFDs,4,2022-10-12,High
+CLT0448,Kai Brown,Gold,Fitzroy,QLD,401351.27,ASX Equities|US Equities|Managed Funds,3,2020-10-17,Low
+CLT0449,Olivia Kumar,Silver,Melbourne CBD,QLD,53219.47,ASX Equities|ETFs|Options,3,2021-08-13,Medium
+CLT0450,Ravi Brown,Silver,Richmond,NSW,31262.55,ASX Equities|US Equities|CFDs,3,2021-08-03,Low
+CLT0451,Priya Li,Gold,Parramatta,QLD,410858.77,ASX Equities|US Equities|ETFs|CFDs|Options|Managed Funds,6,2020-09-12,Medium
+CLT0452,Henry Sharma,Gold,Perth CBD,WA,323361.7,ASX Equities|US Equities|Options,3,2021-09-17,Medium
+CLT0453,Aisha Gupta,Premium,Richmond,QLD,2408999.04,ASX Equities|ETFs|Options|Managed Funds,4,2022-01-03,Medium
+CLT0454,Noah Liu,Silver,New Farm,QLD,92976.58,ASX Equities|US Equities|ETFs,3,2022-09-01,Medium
+CLT0455,Xin Kumar,Silver,Southbank,NSW,33339.81,ASX Equities|ETFs,2,2022-05-16,Medium
+CLT0456,Rohan Khan,Silver,Southbank,NSW,61946.88,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-06-28,Medium
+CLT0457,Amelia Singh,Standard,Surry Hills,WA,1272.49,ASX Equities|US Equities|ETFs,3,2022-04-06,High
+CLT0458,Henry Patel,Gold,Sydney CBD,VIC,287464.26,ASX Equities|ETFs|Managed Funds,3,2020-07-22,Medium
+CLT0459,Aisha Tran,Standard,St Kilda,SA,2351.28,US Equities|ETFs,2,2021-09-11,Low
+CLT0460,Mia Kumar,Gold,Fortitude Valley,QLD,147527.17,ASX Equities|US Equities|ETFs|CFDs|Options,5,2021-05-16,Low
+CLT0461,George Wilson,Silver,Fortitude Valley,QLD,33814.47,ASX Equities|US Equities|ETFs|CFDs,4,2021-11-22,Low
+CLT0462,Vikram Davies,Silver,Subiaco,NSW,73690.77,ASX Equities|US Equities|Options,3,2021-03-18,Low
+CLT0463,Ella Davies,Standard,Surry Hills,NSW,18905.08,ASX Equities|US Equities|ETFs,3,2022-11-21,Low
+CLT0464,Ella Ali,Silver,Subiaco,NSW,68752.66,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2022-01-25,Medium
+CLT0465,Thomas Zhou,Gold,Surry Hills,SA,484869.02,ASX Equities|ETFs|Options|Managed Funds,4,2021-07-03,Low
+CLT0466,Min Williams,Standard,Bondi,SA,9996.89,ASX Equities|US Equities|ETFs,3,2021-11-19,Medium
+CLT0467,Deepa Sharma,Standard,Southbank,NSW,7857.09,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-07-13,Low
+CLT0468,Isla Li,Silver,Richmond,WA,90144.93,ASX Equities|US Equities|ETFs,3,2022-08-06,Medium
+CLT0469,William Brown,Gold,New Farm,QLD,189438.34,ASX Equities|ETFs,2,2021-09-13,Low
+CLT0470,Mia Sharma,Standard,Perth CBD,VIC,24117.34,ASX Equities|US Equities|ETFs|CFDs,4,2021-02-03,Low
+CLT0471,Yan Wang,Silver,Mosman,QLD,25911.59,ASX Equities|US Equities|ETFs|CFDs,4,2022-06-01,Medium
+CLT0472,Thomas Williams,Gold,Subiaco,VIC,487951.53,ASX Equities|ETFs,2,2021-03-08,Low
+CLT0473,Henry Patel,Silver,Fitzroy,QLD,28236.99,ASX Equities|Options,2,2021-02-07,Medium
+CLT0474,Min Jones,Standard,Manly,QLD,22387.43,ASX Equities|US Equities|ETFs|CFDs,4,2021-01-18,Medium
+CLT0475,Charlie Tran,Gold,Fitzroy,QLD,311080.44,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2022-05-11,Low
+CLT0476,William Singh,Premium,Richmond,QLD,4968341.58,ASX Equities|ETFs|Managed Funds,3,2021-04-26,Low
+CLT0477,Henry Wu,Gold,Mosman,NSW,129518.63,ASX Equities|US Equities,2,2021-10-28,Low
+CLT0478,George Wang,Silver,New Farm,QLD,66539.07,ASX Equities|US Equities|CFDs,3,2020-09-25,Medium
+CLT0479,Fang Nguyen,Premium,Chatswood,QLD,4861861.41,ASX Equities|US Equities|ETFs|Managed Funds,4,2020-10-09,Low
+CLT0480,Henry Ali,Silver,New Farm,QLD,64232.34,ASX Equities|US Equities|ETFs,3,2021-09-10,High
+CLT0481,Thomas Johnson,Silver,Fortitude Valley,WA,72204.9,ASX Equities|ETFs|CFDs|Managed Funds,4,2020-08-23,High
+CLT0482,Priya Tran,Standard,Subiaco,NSW,17697.97,ASX Equities|US Equities|CFDs|Options,4,2021-06-01,High
+CLT0483,Vikram Williams,Gold,Chatswood,NSW,281816.43,ASX Equities|US Equities|ETFs|Managed Funds,4,2022-11-18,Medium
+CLT0484,Thomas Singh,Silver,Perth CBD,SA,72066.86,ASX Equities|US Equities|ETFs,3,2022-04-21,Medium
+CLT0485,Emma Kumar,Gold,Southbank,SA,333725.72,ASX Equities|US Equities|ETFs|CFDs|Options,5,2020-09-11,High
+CLT0486,Arjun Williams,Gold,Sydney CBD,NSW,460463.2,ASX Equities|US Equities|Managed Funds,3,2021-04-16,Low
+CLT0487,Noah Patel,Gold,Manly,SA,118178.55,ASX Equities|US Equities|ETFs|Managed Funds,4,2021-02-03,Low
+CLT0488,Chloe Wang,Silver,St Kilda,NSW,46072.24,ASX Equities|US Equities|ETFs,3,2022-06-07,Low
+CLT0489,Amelia Martin,Silver,North Sydney,VIC,96280.86,ASX Equities,1,2021-06-08,Low
+CLT0490,Ella Johnson,Premium,St Kilda,QLD,4506187.03,US Equities|ETFs|Options,3,2020-07-21,Low
+CLT0491,Ravi Brown,Gold,Parramatta,VIC,282262.7,ASX Equities|US Equities|ETFs|Options|Managed Funds,5,2020-10-17,Medium
+CLT0492,Mia Sharma,Standard,St Kilda,VIC,15883.18,ASX Equities|CFDs|Options|Managed Funds,4,2022-01-03,Medium
+CLT0493,Hui Wilson,Silver,Fitzroy,VIC,45803.59,ASX Equities|US Equities|ETFs|CFDs|Managed Funds,5,2021-08-07,Low
+CLT0494,Jun Taylor,Silver,Melbourne CBD,VIC,39109.09,ASX Equities|US Equities|ETFs|CFDs|Options,5,2022-05-09,High
+CLT0495,Jun Ahmed,Standard,Fortitude Valley,WA,12128.76,ASX Equities|Managed Funds,2,2020-09-15,Medium
+CLT0496,Vikram White,Standard,Perth CBD,VIC,9480.45,ASX Equities|US Equities|Options|Managed Funds,4,2021-08-05,Low
+CLT0497,Priya Ali,Standard,Chatswood,WA,15007.75,US Equities|ETFs|Options,3,2021-10-01,High
+CLT0498,George Smith,Silver,Brisbane CBD,QLD,30830.1,ASX Equities|CFDs,2,2020-10-22,Low
+CLT0499,Hui Patel,Gold,Fitzroy,NSW,489757.92,ASX Equities|US Equities|ETFs,3,2021-04-27,Low
+CLT0500,Amelia Ali,Standard,Parramatta,SA,24669.06,ASX Equities|US Equities|ETFs|CFDs,4,2020-12-25,Low
